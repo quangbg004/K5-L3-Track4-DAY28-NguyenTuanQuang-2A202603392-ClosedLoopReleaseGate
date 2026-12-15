@@ -1,0 +1,9 @@
+# Keep the supplied long titles inside the two-column figures.
+axes.titlesize: 9
+axes.titlepad: 9
+axes.labelsize: 8.5
+xtick.labelsize: 8.5
+ytick.labelsize: 8.5
+savefig.bbox: tight
+savefig.pad_inches: 0.16
+savefig.dpi: 165
